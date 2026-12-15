@@ -1,0 +1,7 @@
+# Only the fonts and the README are published. Everything else stays local.
+/*
+!/.gitignore
+!/README.md
+!/fonts/
+/fonts/*
+!/fonts/gujarati/
