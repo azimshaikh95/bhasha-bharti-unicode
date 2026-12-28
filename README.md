@@ -5,9 +5,31 @@ These are the Bhasha Bharti fonts, rebuilt so they work with standard Unicode te
 - **Gujarati** (144 fonts): Gopika Two, Akshar, Ajanta, Alap and others, in [fonts/gujarati](fonts/gujarati).
 - **Hindi / Devanagari** (79 fonts): SangamTwo, Santosh, Kautilya, Sulabh, VedikTwo and others, in [fonts/devanagari](fonts/devanagari).
 
-The letter shapes are the same as the old fonts; only the encoding is new. You type with any Unicode Gujarati or Hindi keyboard.
+The letter shapes are the same as the old fonts, apart from a few letters that were wrong in the old files and have been corrected; the encoding is new. You type with any Unicode Gujarati or Hindi keyboard.
 
 Each rebuilt font has the prefix **Uni**, so it can be installed next to the old one. For example, *Gopika Two* becomes **UniGopikaTwo**, file `Uni_GOTN____.TTF`, and *SangamTwo* becomes **UniSangamTwo**, file `Uni_SANGTN__.TTF`.
+
+## Preview
+
+Compare the fonts before downloading. Every font shows the same text at the same size, with its name, style and file name. Click an image, then zoom in to see it at full size.
+
+Fonts are grouped by how they look, so some heavy fonts labelled "Regular" are under Bold and heavy. To see everything together, open [all 223 fonts in one image](preview.png).
+
+### Regular
+
+[![Regular fonts](previews/regular.png)](previews/regular.png)
+
+### Bold and heavy
+
+[![Bold and heavy fonts](previews/bold.png)](previews/bold.png)
+
+### Italic
+
+[![Italic fonts](previews/italic.png)](previews/italic.png)
+
+### Decorative (outline, stripe, ornamental)
+
+[![Decorative (outline, stripe, ornamental) fonts](previews/decorative.png)](previews/decorative.png)
 
 ## Install
 
